@@ -1,0 +1,8 @@
+{
+  "name": "vinewood-bot",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=20.12" },
+  "dependencies": { "discord.js": "^14.29.0" }
+}
